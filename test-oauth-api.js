@@ -91,7 +91,7 @@ app.whenReady().then(async () => {
         'anthropic-beta': 'oauth-2025-04-20,claude-code-20250219,interleaved-thinking-2025-05-14',
       },
       body: JSON.stringify({
-        model: 'claude-3-5-haiku-20241022',
+        model: 'claude-haiku-4-5',
         max_tokens: 40,
         messages: [{ role: 'user', content: 'Reply with just "pong". Nothing else.' }],
       }),
