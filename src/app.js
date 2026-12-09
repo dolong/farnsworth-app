@@ -296,7 +296,7 @@ function modelToApiId(displayName) {
     'Opus 4.8 High': 'claude-opus-4-8',
     'Opus 4.7': 'claude-opus-4-7',
     'Opus 4.6': 'claude-opus-4-6',
-    'Opus 4.5': 'claude-opus-4-5-20251101',
+    'Opus 4.5': 'claude-opus-5-5', // retires Jan 22 2027; saved settings route to 5.5
     'Sonnet 5.5': 'claude-sonnet-5-5',
     'Sonnet 5': 'claude-sonnet-5',
     'Sonnet 4.6': 'claude-sonnet-4-6',
