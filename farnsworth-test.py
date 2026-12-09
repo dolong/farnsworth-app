@@ -467,7 +467,7 @@ class Tester:
     # through untouched. Source: src/app.js modelToApiId (Jul 6 2026 table).
     LLM_MODEL_ALIASES = {
         'haiku': 'claude-haiku-4-5',
-        'sonnet': 'claude-sonnet-5',
+        'sonnet': 'claude-sonnet-5-5',
         'opus': 'claude-opus-4-8',
     }
 
@@ -480,7 +480,7 @@ class Tester:
         model_id = (
             self.LLM_MODEL_ALIASES.get((model or '').strip().lower(), model)
             or os.environ.get('FARNSWORTH_TEST_MODEL')
-            or 'claude-sonnet-5'
+            or 'claude-sonnet-5-5'
         )
         print(f'[{model_id}]', end=' ', flush=True)
         content = []

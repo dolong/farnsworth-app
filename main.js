@@ -5135,7 +5135,7 @@ async function spawnTestRunner(testPath, runnerEnv) {
 // (FARNSWORTH_TEST_MODEL). Mirrors src/app.js modelToApiId — keep in sync.
 // Unknown values pass through: the runner accepts haiku/sonnet/opus aliases
 // and full API ids. Returns null when the setting is unset (runner default:
-// claude-sonnet-4-5).
+// claude-sonnet-5-5).
 const MODEL_DISPLAY_TO_API = {
   'Opus 5.5': 'claude-opus-5-5',
   'Opus 5.5 High': 'claude-opus-5-5',
@@ -5146,9 +5146,10 @@ const MODEL_DISPLAY_TO_API = {
   'Opus 4.7': 'claude-opus-4-7',
   'Opus 4.6': 'claude-opus-4-6',
   'Opus 4.5': 'claude-opus-4-5-20251101',
+  'Sonnet 5.5': 'claude-sonnet-5-5',
   'Sonnet 5': 'claude-sonnet-5',
   'Sonnet 4.6': 'claude-sonnet-4-6',
-  'Sonnet 4.5': 'claude-sonnet-4-5',
+  'Sonnet 4.5': 'claude-sonnet-5-5', // retired Nov 30 2026; saved settings route to 5.5
   'Haiku 4.5': 'claude-haiku-4-5',
   'Fable 5': 'claude-fable-5',
 };
