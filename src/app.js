@@ -307,6 +307,7 @@ function modelToApiId(displayName) {
     'GPT-5.6 Terra': 'gpt-5.6-terra',
     'GPT-5.6 Luna': 'gpt-5.6-luna',
     'GPT-6 Astra': 'gpt-6-astra',
+    'GPT-6.3 Astra': 'gpt-6.3-astra',
   };
   // Custom-endpoint models resolve by display name to their raw apiId.
   for (const ep of (state.settings?.customEndpoints || [])) {
@@ -454,6 +455,7 @@ const CHAT_MODEL_OPTIONS = [
   { provider: 'openai', apiId: 'gpt-5.6-terra', display: 'GPT-5.6 Terra',       effort: null, desc: 'OpenAI · 1.05M context · balanced' },
   { provider: 'openai', apiId: 'gpt-5.6-luna', display: 'GPT-5.6 Luna',         effort: null, desc: 'OpenAI · 1.05M context · fast + affordable' },
   { provider: 'openai', apiId: 'gpt-6-astra', display: 'GPT-6 Astra', effort: null, desc: 'OpenAI · Responses API · frontier reasoning + tools' },
+  { provider: 'openai', apiId: 'gpt-6.3-astra', display: 'GPT-6.3 Astra', effort: null, desc: 'OpenAI · Responses API · newest Astra, frontier reasoning + tools' },
 ];
 
 // Model picker popover — anchored under a dropdown button in Settings → AI.
@@ -9779,6 +9781,7 @@ function providerLabel(provider) { return provider === 'openai' ? 'OpenAI' : 'An
 function providerDisplayName(provider, apiId, rawDisplay) {
   if (provider === 'anthropic') return String(rawDisplay || apiId).replace(/^Claude\s+/i, '');
   if (/^gpt-6-astra$/i.test(apiId)) return 'GPT-6 Astra';
+  if (/^gpt-6\.3-astra$/i.test(apiId)) return 'GPT-6.3 Astra';
   return String(apiId || rawDisplay || '').replace(/^gpt-/i, 'GPT-').replace(/^o([0-9])/i, 'o$1');
 }
 function providerModelDescription(row) {

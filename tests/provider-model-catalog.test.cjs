@@ -25,6 +25,8 @@ test('GPT-6 Astra is enabled now that the Responses adapter exists', () => {
   assert.ok(main.includes('function isResponsesModel(model, ep)'));
   assert.ok(app.includes("apiId: 'gpt-6-astra'"));
   assert.ok(app.includes("'GPT-6 Astra': 'gpt-6-astra'"));
+  assert.ok(app.includes("apiId: 'gpt-6.3-astra'"));
+  assert.ok(app.includes("'GPT-6.3 Astra': 'gpt-6.3-astra'"));
   assert.ok(main.includes('Needs compatibility validation with the current Chat Completions agent adapter'));
   assert.ok(main.includes('function collapseOpenAIModelSnapshots(models)'));
   assert.ok(main.includes('function parseOpenAIDocumentedModels(catalogMarkdown, latestMarkdown)'));

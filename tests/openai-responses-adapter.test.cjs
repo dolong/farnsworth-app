@@ -38,6 +38,7 @@ test('isResponsesModel claims the gpt-6 family and endpoint opt-ins only', () =>
   assert.equal(isResponsesModel('gpt-6-astra'), true);
   assert.equal(isResponsesModel('gpt-6'), true);
   assert.equal(isResponsesModel('gpt-6.1-astra'), true);
+  assert.equal(isResponsesModel('gpt-6.3-astra'), true);
   assert.equal(isResponsesModel('openai/gpt-6-astra'), true);
   // Everything already served by /v1/chat/completions must NOT be claimed,
   // or existing model implementations silently change transport.
